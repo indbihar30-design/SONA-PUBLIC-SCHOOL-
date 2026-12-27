@@ -152,8 +152,8 @@ const vl=$("videoList");vl.innerHTML="";try{const vids=await getVideos();if(!vid
 $("menuBtn").onclick=()=>$("navLinks").classList.toggle("open");$("navLinks").querySelectorAll("a").forEach(a=>a.onclick=()=>$("navLinks").classList.remove("open"));
 $("adminClose").onclick=()=>{ $("adminModal").classList.remove("open"); history.replaceState(null,"",location.pathname+location.search); };
 $("adminModal").addEventListener("click",e=>{if(e.target===$("adminModal")){ $("adminModal").classList.remove("open"); history.replaceState(null,"",location.pathname+location.search); }});
-const ADMIN_USERNAME = "SONA PUBLIC SCHOOL";
-const ADMIN_PASSWORD = "2000";
+const ADMIN_USERNAME = "DIVYANSHU";
+const ADMIN_PASSWORD = "2012";
 let adminUnlocked = false;
 $("loginForm").onsubmit=async e=>{e.preventDefault();const username=$("adminUsername").value.trim();const password=$("adminPassword").value;if(username===ADMIN_USERNAME && password===ADMIN_PASSWORD){adminUnlocked=true;$("loginArea").style.display="none";$("adminTools").classList.add("show");$("adminPassword").value="";await renderAdmin();toast("Admin panel opened");}else{$("adminLoginStatus").textContent="Invalid username or password.";}};
 $("logout").onclick=()=>{adminUnlocked=false;$("adminTools").classList.remove("show");$("loginArea").style.display="block";$("adminModal").classList.remove("open");history.replaceState(null,"",location.pathname+location.search);};
