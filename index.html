@@ -180,12 +180,6 @@
   </div>
  </div>
 </section>
-<section id="videos">
- <div class="wrap">
-  <div class="section-head"><span class="kicker">Watch & remember</span><h2>School Video Gallery</h2><p>School event videos and memorable moments shared by the administrator will appear here.</p></div>
-  <div class="video-grid" id="schoolVideoGallery"><div class="empty-gallery">🎬<br><strong>School videos will appear here</strong><br>New public videos will appear here.</div></div>
- </div>
-</section>
 <section class="soft" id="faq">
  <div class="wrap">
   <div class="section-head"><span class="kicker">Need to know</span><h2>Frequently Asked Questions</h2><p>Quick answers for parents and visitors.</p></div>
@@ -223,8 +217,7 @@
 <div class="admin-tools" id="adminTools">
 <div class="admin-tabs"><button data-tab="photos">Gallery Photos</button><button data-tab="notices">Notice Board</button><button data-tab="videos">Videos</button><button data-tab="enquiries">Admission Enquiries</button><button data-tab="settings">Admin Settings</button></div>
 <div class="admin-section active" id="tab-photos"><h4>Add a school photo</h4><label style="font-size:12px;font-weight:800">Choose image file (max 50 MB)</label><input type="file" id="photoFile" accept="image/jpeg,image/png,image/webp,image/gif"><input id="photoCaption" placeholder="Photo caption"><button class="btn" id="addPhoto" type="button">Upload Photo</button><div class="admin-list" id="photoList"></div></div>
-<div class="admin-section" id="tab-notices"><h4>Manage notice board</h4><textarea id="newNotice" placeholder="Write a school notice"></textarea><button class="btn" id="addNotice" type="button">Add Notice</button><div class="admin-list" id="noticeList"></div></div>
-<div class="admin-section" id="tab-videos"><h4>Upload a school video</h4><p class="muted" style="font-size:12px">Videos are stored in Supabase Cloud. Maximum file size: 50 MB per video.</p><input type="file" id="videoFile" accept="video/mp4,video/webm,video/quicktime"><input id="videoCaption" placeholder="Video title / caption"><button class="btn" id="addVideo" type="button">Upload Video</button><div class="admin-list" id="videoList"></div></div>
+<div class="admin-section" id="tab-notices"><h4>Manage notice board</h4><textarea id="newNotice" placeholder="Write a school notice"></textarea><button class="btn" id="addNotice" type="button">Add Notice</button><div class="admin-list" id="noticeList"></div></div><h4>Upload a school video</h4><p class="muted" style="font-size:12px">Videos are stored in Supabase Cloud. Maximum file size: 50 MB per video.</p><input type="file" id="videoFile" accept="video/mp4,video/webm,video/quicktime"><input id="videoCaption" placeholder="Video title / caption"><button class="btn" id="addVideo" type="button">Upload Video</button><div class="admin-list" id="videoList"></div></div>
 <div class="admin-section" id="tab-enquiries"><h4>Admission Enquiries</h4><p class="muted" style="font-size:12px">Enquiries submitted on the website are stored securely in the shared database.</p><div class="admin-list" id="enquiryList"></div></div>
 <div class="admin-section" id="tab-settings"><h4>Admin Settings</h4><label style="font-size:12px;font-weight:800">Admin display name (shown in panel)</label><input id="adminDisplayName" placeholder="School Admin username"><button class="btn" id="saveAdminName" type="button">Save Username</button><hr><label style="font-size:12px;font-weight:800">Change login username (admin email)</label><input id="newAdminEmail" type="email" placeholder="New admin email"><button class="btn" id="changeAdminEmail" type="button">Update Email</button><hr><label style="font-size:12px;font-weight:800">Change admin password</label><input id="newAdminPassword" type="password" minlength="8" autocomplete="new-password" placeholder="New password (at least 8 characters)"><button class="btn" id="changeAdminPassword" type="button">Update Password</button><p class="form-note">Supabase may require email confirmation when changing the account email. The login username is the admin email.</p></div>
 <div style="margin-top:20px"><button class="btn" style="background:#526176" id="logout" type="button">Lock Admin Panel / Sign Out</button></div></div></div></div>
